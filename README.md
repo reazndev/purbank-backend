@@ -1,3 +1,28 @@
+<img src="https://raw.githubusercontent.com/reazndev/purbank-meta/main/.github/purbank.png" alt="" height="18" align="absmiddle"> **Purbank** was our final school project, built by [Lukas](https://github.com/lhilfiker), [David](https://github.com/seakyy), [Milan](https://github.com/bettercallmilan) and [Florian (Reazn)](https://github.com/reazndev).
+
+Watch the showcase at [purbank.ch/showcase](https://purbank.ch/showcase). If that link is broken, try [purbank.ruu.by](https://purbank.ruu.by).
+
+This repo is archived. We finished school, got a good grade and had a truly fun time, but all good things must come to an end.
+
+<details>
+<summary>What is Purbank?</summary>
+
+Purbank is an e-banking app we built as a school project. Customers hold accounts, send payments and exchange currencies in the web app, and approve logins and payments in the mobile app. Admins manage users, accounts and payments and read an audit log.
+
+Purbank was never a real bank. We had no banking license and no real customers, and no transaction ever moved real money.
+
+It's split across four repos:
+
+- [purbank-meta](https://github.com/reazndev/purbank-meta): setup with Docker Compose, Caddy and PostgreSQL
+- [purbank-backend](https://github.com/reazndev/purbank-backend): the Spring Boot API
+- [purbank-web-frontend](https://github.com/reazndev/purbank-web-frontend): the Angular web app
+- [purbank-mobile-app](https://github.com/reazndev/purbank-mobile-app): the React Native app for approvals
+
+</details>
+
+<details>
+<summary>Original README</summary>
+
 # Purbank
 The Purbank Core Backend Server. It exposes its API under /api. Please refer to https://github.com/reazndev/purbank-meta for complete Installation Instructions for all required services.
 
@@ -122,3 +147,7 @@ HTML email templates are located in `src/main/resources/templates/email/`:
 - `registration-success.html` - Welcome email after successful registration
 
 Templates use Thymeleaf for dynamic content rendering.
+
+</details>
+
+If you have any questions, feel free to [contact me](mailto:hi@ruu.by).
